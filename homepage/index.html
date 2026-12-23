@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Benjamin Rossetti — Benross</title>
-<meta name="description" content="Benjamin Rossetti (Benross), informaticien à Lausanne. Grade, Food, Atlas, GitHub, Instagram et Discord.">
+<meta name="description" content="Benjamin Rossetti (Benross), informaticien à Lausanne. Grade, Food, Atlas, Toolkit, GitHub, Instagram et Discord.">
 <meta name="theme-color" content="#0a0a0a">
 <script>
 /* ============================================================
@@ -477,8 +477,10 @@ I18N.add({
 "Grade, c’est par ici.": "Grade is this way.",
 "Food : recettes et listes de courses.": "Food: recipes and shopping lists.",
 "Tu as faim ? Food.": "Hungry? Food.",
-"Atlas : 38 styles de design. Tout neuf.": "Atlas: 38 design styles. Brand new.",
+"Atlas : 38 styles de design.": "Atlas: 38 design styles.",
 "L’Atlas. C’est de là que je viens.": "The Atlas. That’s where I come from.",
+"Toolkit : 204 outils. Tout neuf.": "Toolkit: 204 tools. Brand new.",
+"Un PDF à dompter ? Toolkit.": "Got a PDF to tame? Toolkit.",
 "Le code, c’est sur GitHub.": "The code lives on GitHub.",
 "GitHub : @Benross08.": "GitHub: @Benross08.",
 "Des photos, par là.": "Photos, over there.",
@@ -504,6 +506,7 @@ I18N.add({
 "Grade : tes notes d’école, système suisse de 1 à 6. Moyennes, graphiques et agenda.": "Grade: your school grades on the Swiss 1-to-6 scale. Averages, charts and a planner.",
 "Food : recettes et liste de courses en temps réel, même hors ligne. Une IA peut la remplir pour toi.": "Food: recipes and a real-time shopping list, even offline. An AI can fill it in for you.",
 "Atlas : 38 styles de design web, montrés et expliqués un par un.": "Atlas: 38 web design styles, shown and explained one by one.",
+"Toolkit : 204 outils PDF, dev et réseau, à utiliser directement dans le navigateur.": "Toolkit: 204 PDF, dev and network tools, right in your browser.",
 "GitHub : là où Ben range tout son code. Fouille, c’est public.": "GitHub: where Ben keeps all his code. Dig in, it’s public.",
 "Instagram : les photos de Ben. Moins de code, plus de vie.": "Instagram: Ben’s photos. Less code, more life.",
 "Discord : clique et je copie redox3447. Ensuite, ajoute-le.": "Discord: click and I’ll copy redox3447. Then add it.",
@@ -723,20 +726,23 @@ I18N.add({
         <span class="n">02</span><span class="name">Food</span><span class="dots"></span><span class="meta">food.benross.ch ↗</span>
       </a>
       <a class="row" data-in style="animation-delay:0.87s" href="https://atlas.benross.ch" target="_blank" rel="noopener">
-        <span class="n">03</span><span class="name">Atlas<span class="tag">NOUVEAU</span></span><span class="dots"></span><span class="meta">atlas.benross.ch ↗</span>
+        <span class="n">03</span><span class="name">Atlas</span><span class="dots"></span><span class="meta">atlas.benross.ch ↗</span>
       </a>
-      <a class="row" data-in style="animation-delay:0.98s" href="https://github.com/Benross08" target="_blank" rel="noopener">
-        <span class="n">04</span><span class="name">GitHub</span><span class="dots"></span><span class="meta">@Benross08 ↗</span>
+      <a class="row" data-in style="animation-delay:0.98s" href="https://toolkit.benross.ch" target="_blank" rel="noopener">
+        <span class="n">04</span><span class="name">Toolkit<span class="tag">NOUVEAU</span></span><span class="dots"></span><span class="meta">toolkit.benross.ch ↗</span>
       </a>
-      <a class="row" data-in style="animation-delay:1.09s" href="https://www.instagram.com/sw._.ben/" target="_blank" rel="noopener">
-        <span class="n">05</span><span class="name">Instagram</span><span class="dots"></span><span class="meta">sw._.ben ↗</span>
+      <a class="row" data-in style="animation-delay:1.09s" href="https://github.com/Benross08" target="_blank" rel="noopener">
+        <span class="n">05</span><span class="name">GitHub</span><span class="dots"></span><span class="meta">@Benross08 ↗</span>
       </a>
-      <button class="row" id="discord" data-in style="animation-delay:1.20s" type="button" aria-label="Copier le pseudo Discord redox3447">
-        <span class="n">06</span><span class="name">Discord</span><span class="dots"></span><span class="meta keep" id="discordMeta">redox3447 · copier</span>
+      <a class="row" data-in style="animation-delay:1.20s" href="https://www.instagram.com/sw._.ben/" target="_blank" rel="noopener">
+        <span class="n">06</span><span class="name">Instagram</span><span class="dots"></span><span class="meta">sw._.ben ↗</span>
+      </a>
+      <button class="row" id="discord" data-in style="animation-delay:1.31s" type="button" aria-label="Copier le pseudo Discord redox3447">
+        <span class="n">07</span><span class="name">Discord</span><span class="dots"></span><span class="meta keep" id="discordMeta">redox3447 · copier</span>
       </button>
     </nav>
 
-    <footer class="glass" data-in style="animation-delay:1.35s">
+    <footer class="glass" data-in style="animation-delay:1.46s">
       <span>&copy; <span id="year">2026</span> Benjamin Rossetti</span>
       <span class="ft-r">Lausanne <span class="dot">●</span> Suisse <button type="button" class="lang" data-lang-switch>EN</button></span>
     </footer>
@@ -1062,7 +1068,8 @@ I18N.add({
   var LINKS = {
     'grade.benross.ch': ['Grade ! Le projet en vedette.', 'Grade, c’est par ici.'],
     'food.benross.ch': ['Food : recettes et listes de courses.', 'Tu as faim ? Food.'],
-    'atlas.benross.ch': ['Atlas : 38 styles de design. Tout neuf.', 'L’Atlas. C’est de là que je viens.'],
+    'atlas.benross.ch': ['Atlas : 38 styles de design.', 'L’Atlas. C’est de là que je viens.'],
+    'toolkit.benross.ch': ['Toolkit : 204 outils. Tout neuf.', 'Un PDF à dompter ? Toolkit.'],
     'github.com': ['Le code, c’est sur GitHub.', 'GitHub : @Benross08.'],
     'www.instagram.com': ['Des photos, par là.', 'Instagram : sw._.ben.'],
     'discord': ['Clique et je copie le pseudo.', 'Discord : redox3447.']
@@ -1224,6 +1231,7 @@ I18N.add({
     'grade.benross.ch': 'Grade : tes notes d’école, système suisse de 1 à 6. Moyennes, graphiques et agenda.',
     'food.benross.ch': 'Food : recettes et liste de courses en temps réel, même hors ligne. Une IA peut la remplir pour toi.',
     'atlas.benross.ch': 'Atlas : 38 styles de design web, montrés et expliqués un par un.',
+    'toolkit.benross.ch': 'Toolkit : 204 outils PDF, dev et réseau, à utiliser directement dans le navigateur.',
     'github.com': 'GitHub : là où Ben range tout son code. Fouille, c’est public.',
     'www.instagram.com': 'Instagram : les photos de Ben. Moins de code, plus de vie.',
     'discord': 'Discord : clique et je copie redox3447. Ensuite, ajoute-le.'
